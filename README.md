@@ -1,4 +1,4 @@
-# PropFi: Real Estate Tokenization & Trading Platform
+# Prop-Fi: Real Estate Tokenization & Trading Platform
 
 **Website**: [https://hof-gilt.vercel.app](https://hof-gilt.vercel.app)
 
@@ -11,7 +11,7 @@ Indian real estate prices are frequently distorted by factors beyond pure market
 3. Circle Rate Exploitation: Major gaps between official Government guidance values and Listed prices.
 4. Black Money Transactions: Undocumented cash components that distort absolute market value.
 
-## The PropFi Solution & Tech Stack
+## The Prop-Fi Solution & Tech Stack
 PropFi leverages Blockchain Immutability and an AI-driven pricing oracle to create a transparent, liquid environment for investors.
 
 ### Technology Stack & Architecture
@@ -41,7 +41,7 @@ File: src/pages/DAO.tsx
 - The active status badge dynamically shifts from "Active Voting" to "Vote Recorded".
 - The system returns a mock on-chain TX receipt mapping the vote hash.
 
-### 3. PropFi Integrity Oracle (Anti-Fraud AI Engine)
+### 3. Prop-Fi Integrity Oracle (Anti-Fraud AI Engine)
 File: src/pages/AssetDetail.tsx
 - A dedicated anti-fraud UI panel built dynamically into every property detail page.
 - Price Composition Model: Visual weighted bars rendering the algorithmic focus:
@@ -51,7 +51,7 @@ File: src/pages/AssetDetail.tsx
   - Market Sentiment (15%)
 - Circle Rate Gap Analysis: 3-column data grid strictly comparing Circle Rate vs Listed Price vs Gap Percentage.
 - Manipulation Alerts: Dynamically rendered red flags catching conditions like "Price > 2x circle rate", "Price exceeds rental yield support", or missing legal certifications.
-- PropFi Trust Signals: Renders green certification chips upon validation of White money structure, GST trail availability, Broker-free status, and RERA verification.
+- Prop-Fi Trust Signals: Renders green certification chips upon validation of White money structure, GST trail availability, Broker-free status, and RERA verification.
 - Overall Verdict: The algorithmic output text adapts dynamically between Healthy, Moderate Caution, or High Risk based on the calculated manipulation gap.
 
 ### 4. AI Valuation Modal
